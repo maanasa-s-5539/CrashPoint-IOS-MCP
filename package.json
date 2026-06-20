@@ -98,6 +98,6 @@
   },
   "homepage": "https://github.com/maanasa-s-5539/CrashPoint-IOS-MCP#readme",
   "overrides": {
-    "hono": ">=4.12.14"
+    "hono": ">=4.12.26"
   }
 }
